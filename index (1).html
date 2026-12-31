@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- PRUEBA 1: este es el título que aparece en la pestaña del navegador -->
+  <title>Mi primera página</title>
+
+  <style>
+    /* PRUEBA 2: cambiá estos colores y mirá qué pasa.
+       Buscá "selector de color" en Google para elegir otros códigos. */
+    :root {
+      --fondo: #f3efe6;
+      --texto: #22302b;
+      --acento: #c4472b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--fondo);
+      color: var(--texto);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      line-height: 1.6;
+      transition: background 0.4s, color 0.4s;
+    }
+
+    /* Esta clase se activa con el botón de abajo */
+    body.noche {
+      --fondo: #16211d;
+      --texto: #f3efe6;
+      --acento: #ff8a66;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(40px, 9vw, 72px);
+      line-height: 1.05;
+      font-weight: normal;
+    }
+
+    h2 {
+      margin: 48px 0 8px;
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    a { color: var(--acento); }
+
+    button {
+      margin-top: 24px;
+      padding: 14px 24px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--texto);
+      color: var(--fondo);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid var(--acento);
+      outline-offset: 3px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- PRUEBA 3: cambiá los textos que están entre las etiquetas -->
+    <h1>Hola, esta página la hice yo</h1>
+    <p>Todo lo que ves acá se puede cambiar. Abrí el archivo con un editor de texto, modificá una palabra, guardá y recargá el navegador.</p>
+
+    <button id="boton" type="button">Pasar a modo noche</button>
+
+    <h2>Una lista</h2>
+    <!-- PRUEBA 4: copiá una línea <li> entera y pegala abajo para sumar otra -->
+    <ul>
+      <li>Lo primero que quiero probar</li>
+      <li>Lo segundo</li>
+      <li>Lo tercero</li>
+    </ul>
+
+    <h2>Un link</h2>
+    <p>Para aprender más, está la <a href="https://developer.mozilla.org/es/docs/Learn_web_development">guía de MDN en español</a>.</p>
+
+    <!-- PRUEBA 5: para sumar una foto, guardala en la misma carpeta que este
+         archivo con el nombre foto.jpg y borrá las dos marcas de comentario
+         que rodean la línea de abajo -->
+    <!-- <img src="foto.jpg" alt="Descripción de la foto"> -->
+
+  </main>
+
+  <script>
+    // Esto hace que el botón funcione
+    const boton = document.getElementById("boton");
+    boton.addEventListener("click", function () {
+      const esNoche = document.body.classList.toggle("noche");
+      boton.textContent = esNoche ? "Volver a modo día" : "Pasar a modo noche";
+    });
+  </script>
+</body>
+</html>
