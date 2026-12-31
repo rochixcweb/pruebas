@@ -11,8 +11,8 @@
     /* PRUEBA 2: cambiá estos colores y mirá qué pasa.
        Buscá "selector de color" en Google para elegir otros códigos. */
     :root {
-      --fondo: #f3efe6;
-      --texto: #22302b;
+      --fondo: #dbc1c7;
+      --texto: ##f02652;
       --acento: #c4472b;
     }
 
@@ -22,7 +22,7 @@
       margin: 0;
       background: var(--fondo);
       color: var(--texto);
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: Georgia, "Roboto", serif;
       font-size: 19px;
       line-height: 1.6;
       transition: background 0.4s, color 0.4s;
@@ -30,9 +30,9 @@
 
     /* Esta clase se activa con el botón de abajo */
     body.noche {
-      --fondo: #16211d;
-      --texto: #f3efe6;
-      --acento: #ff8a66;
+      --fondo: #dbc1c7;
+      --texto: #f02652;
+      --acento: #c4472b;
     }
 
     main {
@@ -90,16 +90,19 @@
 
     <button id="boton" type="button">Pasar a modo noche</button>
 
-    <h2>Una lista</h2>
+    <h2>Mi lista de año nuevo</h2>
     <!-- PRUEBA 4: copiá una línea <li> entera y pegala abajo para sumar otra -->
     <ul>
-      <li>Lo primero que quiero probar</li>
-      <li>Lo segundo</li>
-      <li>Lo tercero</li>
+      <li>DORMIR</li>
+      <li>buscar el vestido de vir</li>
+      <li>hacer profiteroles</li>
+      <li>teñirme el pelo</li>
     </ul>
+    
+<h2>averiguar por la imprenta</h2>
 
-    <h2>Un link</h2>
-    <p>Para aprender más, está la <a href="https://developer.mozilla.org/es/docs/Learn_web_development">guía de MDN en español</a>.</p>
+
+    <p><a href="https://developer.mozilla.org/es/docs/Learn_web_development"></a>.</p>
 
     <!-- PRUEBA 5: para sumar una foto, guardala en la misma carpeta que este
          archivo con el nombre foto.jpg y borrá las dos marcas de comentario
